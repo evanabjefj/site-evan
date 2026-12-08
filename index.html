@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172d24">
+  <meta name="description" content="Éclat Vert, paysagiste à Vallet : création, aménagement et entretien de jardins.">
+  <title>Éclat Vert — Paysagiste à Vallet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#172d24;--green:#58745b;--sage:#dfe8dc;--cream:#f7f6f0;--ink:#202820;--muted:#69736a;--white:#fff;--line:rgba(32,40,32,.12);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}button,input,textarea{font:inherit}.container{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .site-header{position:absolute;z-index:10;inset:0 0 auto;color:white}.nav{height:92px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.2)}.brand{display:inline-flex;align-items:center;gap:12px;font-size:15px;font-weight:700;letter-spacing:2px}.brand strong{color:#c6d6bd}.brand-mark{width:39px;height:39px;border:1px solid rgba(255,255,255,.65);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:15px;letter-spacing:0}.nav-links{display:flex;align-items:center;gap:36px;font-size:13px;font-weight:600}.nav-links a{opacity:.9;transition:opacity .2s}.nav-links a:hover{opacity:1}.nav-links .nav-cta{padding:12px 19px;border:1px solid rgba(255,255,255,.7);border-radius:3px}.menu-toggle{display:none;background:none;border:0;color:white;font-size:26px}
+    .hero{min-height:740px;height:92vh;max-height:900px;position:relative;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(13,31,23,.82) 0%,rgba(13,31,23,.56) 52%,rgba(13,31,23,.12) 100%),url("https://cdn.webshopapp.com/shops/73923/files/486698917/1600x900x1/image.jpg") center/cover}.hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--cream))}.hero-content{position:relative;z-index:1;padding-top:65px}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700;color:#d4e0ce;margin:0 0 22px}.eyebrow.green{color:var(--green)}h1,h2,h3,p{margin-top:0}h1{font:600 clamp(48px,7vw,82px)/1.08 var(--serif);letter-spacing:-1.7px;max-width:760px;margin-bottom:24px}h1 em{color:#c9d9c2;font-weight:500}.hero-text{max-width:520px;color:rgba(255,255,255,.84);font-size:17px;margin-bottom:34px}.hero-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.button{display:inline-flex;justify-content:center;align-items:center;min-height:51px;padding:0 23px;border:1px solid transparent;border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.5px;cursor:pointer;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px)}.button-primary{background:#d7e2d0;color:var(--forest)}.button-primary:hover{background:white}.button-link{padding-inline:0;color:white}.button-link span{font-size:20px;margin-left:10px}
+    .intro{padding-block:112px 55px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}.intro h2,.gallery-heading h2,.contact h2{font:600 clamp(35px,4vw,51px)/1.15 var(--serif);letter-spacing:-.7px;margin:0;max-width:510px}.intro>p{color:var(--muted);max-width:490px;margin:0 0 5px;font-size:15px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:115px}.service-card{position:relative;background:white;padding:34px 32px 38px;min-height:265px;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}.service-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(28,48,34,.08)}.service-number{position:absolute;right:28px;top:27px;color:#a5b3a3;font-size:12px;letter-spacing:1px}.service-icon{width:46px;height:46px;border-radius:50%;background:var(--sage);color:var(--forest);display:grid;place-items:center;font-size:22px;margin-bottom:24px}.service-card h3{font:600 23px var(--serif);margin-bottom:12px}.service-card p{color:var(--muted);font-size:13px;margin:0}
+    .gallery-section{background:#edf0e9;padding:100px 0 110px}.gallery-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.gallery{display:grid;grid-template-columns:1.45fr 1fr 1fr;grid-template-rows:330px;gap:16px}.gallery figure{margin:0;overflow:hidden;background:#dce4d9}.gallery img{transition:transform .6s}.gallery figure:hover img{transform:scale(1.045)}.gallery-large{grid-row:span 1}
+    .approach{padding:100px 0;display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:center}.approach-image{height:430px;overflow:hidden}.approach-copy h2{font:600 clamp(34px,4vw,48px)/1.15 var(--serif);margin-bottom:22px}.approach-copy>p{color:var(--muted);font-size:14px;max-width:500px}.approach-points{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}.approach-points div{border-top:1px solid var(--line);padding-top:13px;font-size:13px;font-weight:600}.approach-points span{display:block;color:var(--green);font-size:11px;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:5px}
+    .contact{background:var(--forest);color:white;padding:100px 0}.contact-grid{display:grid;grid-template-columns:1fr .85fr;gap:100px}.contact .eyebrow{color:#b9cbb5}.contact h2{max-width:450px;margin-bottom:20px}.contact-copy{color:rgba(255,255,255,.7);max-width:440px;font-size:14px}.contact-details{display:grid;gap:20px;margin-top:42px}.contact-details a,.contact-details div{display:flex;flex-direction:column;gap:3px}.contact-details span{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#b9cbb5}.contact-details strong{font-size:15px;font-weight:500}.contact-form{background:#fff;color:var(--ink);padding:35px}.contact-form label{display:block;font-size:12px;font-weight:700;margin-bottom:18px}.contact-form input,.contact-form textarea{display:block;width:100%;margin-top:8px;padding:12px 13px;border:1px solid #dce1d9;border-radius:2px;background:#fbfcf9;outline:none;color:var(--ink);font-size:14px}.contact-form input:focus,.contact-form textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(88,116,91,.12)}.contact-form textarea{resize:vertical;min-height:120px}.contact-form .button{width:100%;background:var(--forest);color:white}.contact-form .button:hover{background:var(--green)}.form-note{font-size:11px;color:var(--muted);margin:12px 0 0}
+    footer{background:#102219;color:rgba(255,255,255,.65);padding:26px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-inner .brand{color:white;font-size:12px}.footer-inner .brand-mark{width:32px;height:32px;font-size:12px}.footer-inner p{font-size:11px;margin:0}
+    @media(max-width:800px){.nav{height:76px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;padding:22px 24px 28px;background:var(--forest);flex-direction:column;align-items:stretch;gap:18px}.nav-links.open{display:flex}.nav-links .nav-cta{text-align:center}.hero{min-height:680px;height:86vh;background-position:60% center}.intro{grid-template-columns:1fr;gap:22px;padding-top:80px}.services{grid-template-columns:1fr;padding-bottom:80px}.service-card{min-height:0}.gallery-section{padding:75px 0}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:250px 210px}.gallery figure:first-child{grid-column:span 2}.approach{grid-template-columns:1fr;gap:35px;padding:75px 0}.approach-image{height:330px}.contact{padding:75px 0}.contact-grid{grid-template-columns:1fr;gap:45px}.footer-inner{flex-wrap:wrap}.footer-inner p:last-child{width:100%}}
+    @media(max-width:480px){.container{width:min(100% - 34px,1160px)}.hero{min-height:650px}.hero-content{padding-top:40px}h1{font-size:48px}.hero-text{font-size:15px}.hero-actions{gap:12px}.button{padding-inline:16px}.button-link{font-size:11px}.gallery{grid-template-rows:210px 165px;gap:9px}.contact-form{padding:24px 19px}.approach-points{gap:14px}.footer-inner{align-items:flex-start;flex-direction:column;gap:12px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="site-header" id="accueil">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Éclat Vert — Accueil"><span class="brand-mark">EV</span><span>ÉCLAT <strong>VERT</strong></span></a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#accueil">Accueil</a><a href="#prestations">Prestations</a><a href="#realisations">Réalisations</a><a class="nav-cta" href="#contact">Me contacter</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content container">
+        <p class="eyebrow">Paysagiste · Vallet et alentours</p>
+        <h1>Des extérieurs<br>qui ont <em>du caractère.</em></h1>
+        <p class="hero-text">Création, aménagement et entretien : donnons vie à un jardin qui vous ressemble, pensé pour durer et agréable à vivre au fil des saisons.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#contact">Parlons de votre projet</a><a class="button button-link" href="#realisations">Voir les réalisations <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="intro container" id="prestations">
+      <div><p class="eyebrow green">L’art du paysage</p><h2>Un jardin pensé dans les moindres détails.</h2></div>
+      <p>Chaque extérieur a son potentiel. Éclat Vert vous accompagne pour imaginer des espaces harmonieux, fonctionnels et adaptés à votre terrain, à vos envies et à votre quotidien.</p>
+    </section>
+
+    <section class="services container" aria-label="Nos prestations">
+      <article class="service-card"><span class="service-number">01 / 03</span><div class="service-icon" aria-hidden="true">✳</div><h3>Création & aménagement</h3><p>Plantations, massifs, allées et mise en valeur des espaces pour créer un jardin cohérent et accueillant.</p></article>
+      <article class="service-card"><span class="service-number">02 / 03</span><div class="service-icon" aria-hidden="true">⌁</div><h3>Entretien paysager</h3><p>Tonte, taille, désherbage et entretien régulier pour garder un extérieur soigné toute l’année.</p></article>
+      <article class="service-card"><span class="service-number">03 / 03</span><div class="service-icon" aria-hidden="true">❋</div><h3>Conseil & végétal</h3><p>Des conseils adaptés au terrain, à l’exposition et aux saisons pour choisir les végétaux et les bons aménagements.</p></article>
+    </section>
+
+    <section class="gallery-section" id="realisations">
+      <div class="container gallery-heading"><div><p class="eyebrow green">Quelques inspirations</p><h2>La nature, mise en scène.</h2></div></div>
+      <div class="gallery container">
+        <figure><img loading="lazy" decoding="async" src="https://cdn.webshopapp.com/shops/73923/files/486698917/1600x900x1/image.jpg" alt="Jardin paysager avec pelouse et plantations"></figure>
+        <figure><img loading="lazy" decoding="async" src="https://www.bomagardencentre.co.uk/files/images/Planting/garden-planting-service-v3-1536x1024-69a591061ae24.png" alt="Espace extérieur fleuri et végétalisé"></figure>
+        <figure><img loading="lazy" decoding="async" src="https://www.jardinage-media.com/storage/589237/conversions/creer-une-allee-autour-de-la-maison-conseils-pratiques-et-inspirations-og.webp" alt="Allée de jardin bordée de végétation"></figure>
+      </div>
+    </section>
+
+    <section class="approach container">
+      <div class="approach-image"><img loading="lazy" decoding="async" src="https://www.rockwaterfarm.com/hs-fs/hubfs/chub_backup/landscape-design-walkway.jpg?height=1333&name=landscape-design-walkway.jpg&width=2000" alt="Détail de plantations dans un jardin"></div>
+      <div class="approach-copy"><p class="eyebrow green">Notre approche</p><h2>Du bon sens, du végétal et le goût du travail bien fait.</h2><p>Un beau jardin ne se résume pas à de jolies plantes. Il doit aussi être adapté à son environnement, facile à vivre et pensé pour évoluer avec le temps. C’est cette vision qui guide chaque projet Éclat Vert.</p><div class="approach-points"><div><span>01 — Écoute</span>Comprendre vos envies</div><div><span>02 — Réflexion</span>Imaginer le bon aménagement</div><div><span>03 — Soin</span>Travailler avec précision</div><div><span>04 — Durabilité</span>Penser au jardin de demain</div></div></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">Entrons en contact</p><h2>Parlons de votre prochain projet.</h2><p class="contact-copy">Une idée, une question ou un besoin d’entretien ? Contactez Éclat Vert pour échanger autour de votre extérieur.</p>
+          <div class="contact-details"><a href="tel:+33654768532"><span>Téléphone</span><strong>06 54 76 85 32</strong></a><a href="mailto:evan.laot@gmail.com"><span>E-mail</span><strong>evan.laot@gmail.com</strong></a><div><span>Zone d’intervention</span><strong>Vallet et alentours</strong></div></div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="nom">Votre nom<input id="nom" name="nom" type="text" autocomplete="name" placeholder="Nom et prénom" required></label>
+          <label for="email">Votre adresse e-mail<input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr" required></label>
+          <label for="message">Parlez-nous de votre projet<textarea id="message" name="message" rows="5" placeholder="Décrivez votre besoin..." required></textarea></label>
+          <button class="button" type="submit">Préparer mon message <span aria-hidden="true">→</span></button>
+          <p class="form-note">Votre application e-mail s’ouvrira avec votre message prêt à être envoyé.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#accueil"><span class="brand-mark">EV</span><span>ÉCLAT <strong>VERT</strong></span></a><p>Création & entretien de jardins · Vallet</p><p>© <span id="year"></span> Éclat Vert. Tous droits réservés.</p></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Fermer le menu' : 'Ouvrir le menu');
+      menuButton.textContent = isOpen ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Ouvrir le menu');
+      menuButton.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contact-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const subject = encodeURIComponent('Demande de renseignement — Éclat Vert');
+      const body = encodeURIComponent(
+        `Bonjour,\n\nNom : ${data.get('nom')}\nE-mail : ${data.get('email')}\n\nProjet :\n${data.get('message')}\n\n`
+      );
+      window.location.href = `mailto:evan.laot@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
